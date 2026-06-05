@@ -1,0 +1,9 @@
+{
+  "order": 43,
+  "name": "Tobias Vogt",
+  "role": "Servicemonteur Sanitär",
+  "department": "Kundendienst",
+  "photo": "/assets/img/team/tobias.jpg",
+  "lehrling": false,
+  "active": true
+}

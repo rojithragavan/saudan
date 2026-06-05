@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "badge": "Solothurn · Seit Generationen Handwerk",
+    "title_line1": "Handwerk mit",
+    "title_accent": "Herzblut",
+    "title_line2": "und Präzision.",
+    "lead": "Sanitär, Heizung, Spenglerei und Flachdach — alles aus einer Hand. Über 75 Jahre Erfahrung, 2'500 realisierte Projekte und ein Team von 40 Spezialisten.",
+    "cta1_text": "Projekt besprechen",
+    "cta1_link": "kontakt/",
+    "cta2_text": "Leistungen ansehen",
+    "cta2_link": "#leistungen",
+    "video": "/assets/video/spotlight-flachdach-sven.mp4",
+    "video_caption_title": "Saudan AG",
+    "video_caption_sub": "Sven · Flachdach-Team"
+  },
+  "stats": [
+    {
+      "value": 75,
+      "label": "Jahre Erfahrung"
+    },
+    {
+      "value": 2500,
+      "label": "Realisierte Projekte"
+    },
+    {
+      "value": 40,
+      "label": "Spezialisten"
+    },
+    {
+      "value": 4,
+      "label": "Gewerke"
+    }
+  ],
+  "leistungen_section": {
+    "eyebrow": "Leistungen",
+    "title": "Vier Gewerke.",
+    "accent": "Ein Partner.",
+    "lead": "Von der Planung bis zur Wartung — wir begleiten Sie über den gesamten Lebenszyklus Ihres Gebäudes."
+  },
+  "karriere": {
+    "title": "Werde Teil unseres",
+    "accent": "Teams.",
+    "lead": "9 offene Stellen in allen vier Gewerken — vom Lernenden bis zur Projektleitung.",
+    "stats": [
+      {
+        "value": "40+",
+        "label": "Mitarbeitende"
+      },
+      {
+        "value": "15",
+        "label": "Lernende"
+      },
+      {
+        "value": "9",
+        "label": "offene Stellen"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Kurhaus Weissenstein",
+  "location": "Oberdorf",
+  "year": "2018 – 2019",
+  "tag": "Alle Gewerke",
+  "client": "Baulink AG (GU)",
+  "architect": "",
+  "description": "Heizung, Sanitär, Spenglerei und Flachdach.",
+  "images": [
+    {
+      "image": "/assets/img/references/kurhaus-1.jpg",
+      "alt": "Kurhaus Weissenstein"
+    },
+    {
+      "image": "/assets/img/references/kurhaus-2.jpg",
+      "alt": "Kurhaus Weissenstein"
+    },
+    {
+      "image": "/assets/img/references/kurhaus-3.jpg",
+      "alt": "Kurhaus Weissenstein"
+    }
+  ],
+  "published": true
+}

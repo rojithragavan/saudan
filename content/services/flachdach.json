@@ -1,0 +1,41 @@
+{
+  "slug": "flachdach",
+  "num": "04",
+  "name": "Flachdach",
+  "title": "Flachdach — dicht, langlebig, nachhaltig.",
+  "lead": "Bitumen-, Kunststoff- und begrünte Flachdächer. Vom Neubau über die Sanierung bis zur Begrünung.",
+  "image": "/assets/img/services/flachdach.jpg",
+  "intro": "Flachdach ist Vertrauenssache. Ein dichtes Flachdach hält 30+ Jahre — wenn es richtig gemacht ist.",
+  "items": [
+    {
+      "title": "Neubau Flachdach",
+      "desc": "Bitumen- und Kunststoffabdichtungen exakt nach SIA-Norm."
+    },
+    {
+      "title": "Flachdachsanierung",
+      "desc": "Bestandsanalyse, Lösungsvorschläge, Ausführung."
+    },
+    {
+      "title": "Dachbegrünung",
+      "desc": "Extensive und intensive Begrünung — Biodiversität fürs Quartier."
+    },
+    {
+      "title": "PV-Vorbereitung",
+      "desc": "Wir bereiten Ihr Dach optimal für die spätere PV-Installation vor."
+    },
+    {
+      "title": "Wartungsverträge",
+      "desc": "Regelmässige Inspektion verhindert teure Schäden."
+    },
+    {
+      "title": "Notfalldienst bei Leckagen",
+      "desc": "Wenn's tropft — wir sind schnell zur Stelle."
+    }
+  ],
+  "contact": {
+    "name": "Sven Wild",
+    "role": "Projektleiter Spenglerei / Flachdach",
+    "photo": "/assets/img/team/sven.jpg",
+    "lead": "Sven ist seit 15 Jahren auf Saudan-Dächern unterwegs."
+  }
+}

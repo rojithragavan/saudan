@@ -1,0 +1,9 @@
+{
+  "order": 40,
+  "name": "Aleksandar Gasic",
+  "role": "Servicemonteur Sanitär / Heizung",
+  "department": "Kundendienst",
+  "photo": "/assets/img/team/aleksandar.jpg",
+  "lehrling": false,
+  "active": true
+}

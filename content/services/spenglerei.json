@@ -1,0 +1,41 @@
+{
+  "slug": "spenglerei",
+  "num": "03",
+  "name": "Spenglerei",
+  "title": "Spenglerei — Massarbeit aus Metall.",
+  "lead": "Bauspenglerei, Dachrandabschlüsse und Fassadenverkleidungen aus Kupfer, Titanzink und Aluminium.",
+  "image": "/assets/img/services/spenglerei.jpg",
+  "intro": "Unsere Spenglerei in Solothurn fertigt seit Generationen Massarbeit — von der präzisen Kantung in der eigenen Werkstatt bis zur Montage am Bau.",
+  "items": [
+    {
+      "title": "Bauspenglerei & Fassaden",
+      "desc": "Fassadenverkleidungen aus Metall — modern, langlebig und wartungsarm."
+    },
+    {
+      "title": "Dachrandabschlüsse",
+      "desc": "Sauber gefertigt, dicht montiert."
+    },
+    {
+      "title": "Dachrinnen & Regenfallrohre",
+      "desc": "Klassisch oder modern — in Kupfer, Titanzink oder Aluminium."
+    },
+    {
+      "title": "Kamineinfassungen",
+      "desc": "Massgeschneiderte Anschlüsse für jede Dachform."
+    },
+    {
+      "title": "Denkmalgerechte Kupferspenglerei",
+      "desc": "Sensible Restaurationen an Altstadthäusern."
+    },
+    {
+      "title": "Reparatur & Service",
+      "desc": "Schnelle Hilfe bei Sturmschäden oder undichten Stellen."
+    }
+  ],
+  "contact": {
+    "name": "Sascha Rieder",
+    "role": "Projektleiter Spenglerei / Flachdach",
+    "photo": "/assets/img/team/sascha.jpg",
+    "lead": "Sascha kommt zur Begehung, nimmt die Masse und macht eine Offerte, die Sie verstehen."
+  }
+}

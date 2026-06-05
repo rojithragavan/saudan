@@ -1,0 +1,9 @@
+{
+  "order": 25,
+  "name": "Sascha Rieder",
+  "role": "Projektleiter Spenglerei / Flachdach",
+  "department": "Technik",
+  "photo": "/assets/img/team/sascha.jpg",
+  "lehrling": false,
+  "active": true
+}

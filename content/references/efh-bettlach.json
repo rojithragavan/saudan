@@ -1,0 +1,24 @@
+{
+  "title": "Einfamilienhaus Bettlach",
+  "location": "Bettlach",
+  "year": "2018 – 2019",
+  "tag": "Alle Gewerke",
+  "client": "Familie Walker",
+  "architect": "graz architekten ag",
+  "description": "Sanitär, Heizung, Flachdach und Spenglerei.",
+  "images": [
+    {
+      "image": "/assets/img/references/bettlach-1.jpg",
+      "alt": "Einfamilienhaus Bettlach"
+    },
+    {
+      "image": "/assets/img/references/bettlach-2.jpg",
+      "alt": "Einfamilienhaus Bettlach"
+    },
+    {
+      "image": "/assets/img/references/bettlach-3.jpg",
+      "alt": "Einfamilienhaus Bettlach"
+    }
+  ],
+  "published": true
+}

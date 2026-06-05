@@ -1,0 +1,9 @@
+{
+  "order": 30,
+  "name": "Eduard Riesen",
+  "role": "Werkstattleiter / Logistiker",
+  "department": "Werkstatt",
+  "photo": "/assets/img/team/eduard.jpg",
+  "lehrling": false,
+  "active": true
+}

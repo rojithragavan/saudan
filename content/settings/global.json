@@ -1,0 +1,15 @@
+{
+  "name": "Saudan AG",
+  "phone": "+41 32 628 22 22",
+  "email": "info@saudan.ch",
+  "street": "Hunnenweg 2",
+  "city": "4502 Solothurn",
+  "hours": "Mo – Fr 07:30 – 12:00 / 13:30 – 17:00",
+  "emergency": "24h für Bestandskunden — über Tel. erreichbar",
+  "social": {
+    "linkedin": "https://www.linkedin.com/company/saudan-ag/",
+    "instagram": "https://www.instagram.com/saudan_ag/",
+    "tiktok": "https://www.tiktok.com/@saudan_ag",
+    "facebook": "https://www.facebook.com/SaudanAG/"
+  }
+}

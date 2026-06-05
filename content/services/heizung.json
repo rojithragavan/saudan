@@ -1,0 +1,41 @@
+{
+  "slug": "heizung",
+  "num": "02",
+  "name": "Heizung",
+  "title": "Heizung — Wärme aus erneuerbarer Energie.",
+  "lead": "Wärmepumpen, Solarthermie, Pellet- und Hybridsysteme. Wir machen Ihr Gebäude fit für die Energiezukunft.",
+  "image": "/assets/img/services/heizung.jpg",
+  "intro": "Die Wärmewende ist Realität in unseren Projekten. Über 60% unserer Heizungsinstallationen sind heute bereits erneuerbare Energien.",
+  "items": [
+    {
+      "title": "Wärmepumpen Luft/Wasser",
+      "desc": "Saubere, effiziente Heizenergie aus der Aussenluft — ideal für Sanierungen."
+    },
+    {
+      "title": "Erdsonden-Wärmepumpen",
+      "desc": "Maximale Effizienz mit konstanter Erdwärme."
+    },
+    {
+      "title": "Solarthermie & Photovoltaik",
+      "desc": "Heizungs- und PV-Anlagen koordiniert geplant."
+    },
+    {
+      "title": "Pellet- und Holzfeuerungen",
+      "desc": "CO₂-neutral heizen mit nachwachsenden Rohstoffen."
+    },
+    {
+      "title": "Heizungsersatz mit Förderberatung",
+      "desc": "Wir kennen die kantonalen Programme und übernehmen die Antragstellung."
+    },
+    {
+      "title": "Wartung & 24h-Servicedienst",
+      "desc": "Regelmässige Wartung verlängert die Lebensdauer."
+    }
+  ],
+  "contact": {
+    "name": "Rashen Wälchli",
+    "role": "Projektleiter Sanitär / Heizung",
+    "photo": "/assets/img/team/rashen.jpg",
+    "lead": "Rashen ist unser Heizungs-Spezialist und rechnet aus, was wirklich rentiert."
+  }
+}

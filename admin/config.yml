@@ -1,0 +1,246 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "assets/img/uploads"
+public_folder: "/assets/img/uploads"
+
+site_url: https://saudanag.netlify.app
+display_url: https://saudanag.netlify.app
+logo_url: https://saudanag.netlify.app/assets/img/logo.svg
+locale: de
+
+collections:
+  # ===== GLOBAL SETTINGS =====
+  - name: "settings"
+    label: "⚙️ Globale Einstellungen"
+    files:
+      - file: "content/settings/global.json"
+        label: "Allgemein"
+        name: "global"
+        fields:
+          - { label: "Firmenname", name: "name", widget: "string", default: "Saudan AG" }
+          - { label: "Telefon", name: "phone", widget: "string", default: "+41 32 628 22 22" }
+          - { label: "E-Mail", name: "email", widget: "string", default: "info@saudan.ch" }
+          - { label: "Adresse Strasse", name: "street", widget: "string", default: "Hunnenweg 2" }
+          - { label: "Adresse PLZ + Ort", name: "city", widget: "string", default: "4502 Solothurn" }
+          - { label: "Öffnungszeiten", name: "hours", widget: "string", default: "Mo – Fr 07:30 – 12:00 / 13:30 – 17:00" }
+          - { label: "Pikettdienst-Hinweis", name: "emergency", widget: "string", default: "24h für Bestandskunden — über Tel. erreichbar" }
+          - label: "Social Media"
+            name: "social"
+            widget: "object"
+            fields:
+              - { label: "LinkedIn URL", name: "linkedin", widget: "string", required: false }
+              - { label: "Instagram URL", name: "instagram", widget: "string", required: false }
+              - { label: "TikTok URL", name: "tiktok", widget: "string", required: false }
+              - { label: "Facebook URL", name: "facebook", widget: "string", required: false }
+
+  # ===== HOMEPAGE =====
+  - name: "pages"
+    label: "📄 Seiten"
+    files:
+      - file: "content/pages/home.json"
+        label: "🏠 Homepage"
+        name: "home"
+        fields:
+          - label: "Hero-Bereich"
+            name: "hero"
+            widget: "object"
+            fields:
+              - { label: "Badge-Text (klein über Titel)", name: "badge", widget: "string" }
+              - { label: "Titel Zeile 1", name: "title_line1", widget: "string" }
+              - { label: "Akzentwort (blau hervorgehoben)", name: "title_accent", widget: "string" }
+              - { label: "Titel Zeile 2", name: "title_line2", widget: "string" }
+              - { label: "Lead-Text", name: "lead", widget: "text" }
+              - { label: "CTA-1 Text", name: "cta1_text", widget: "string", default: "Projekt besprechen" }
+              - { label: "CTA-1 Link", name: "cta1_link", widget: "string", default: "kontakt/" }
+              - { label: "CTA-2 Text", name: "cta2_text", widget: "string", default: "Leistungen ansehen" }
+              - { label: "CTA-2 Link", name: "cta2_link", widget: "string", default: "#leistungen" }
+              - { label: "Hero-Video", name: "video", widget: "file", required: false }
+              - { label: "Video-Caption Titel", name: "video_caption_title", widget: "string", required: false }
+              - { label: "Video-Caption Subtitel", name: "video_caption_sub", widget: "string", required: false }
+          - label: "Statistik-Zahlen"
+            name: "stats"
+            widget: "list"
+            max: 4
+            fields:
+              - { label: "Zahl", name: "value", widget: "number", default: 0 }
+              - { label: "Bezeichnung", name: "label", widget: "string" }
+          - label: "Leistungs-Bereich"
+            name: "leistungen_section"
+            widget: "object"
+            fields:
+              - { label: "Eyebrow", name: "eyebrow", widget: "string", default: "Leistungen" }
+              - { label: "Titel", name: "title", widget: "string" }
+              - { label: "Akzentwort", name: "accent", widget: "string" }
+              - { label: "Lead", name: "lead", widget: "text" }
+          - label: "Karriere-Bereich"
+            name: "karriere"
+            widget: "object"
+            fields:
+              - { label: "Titel", name: "title", widget: "string" }
+              - { label: "Akzentwort", name: "accent", widget: "string" }
+              - { label: "Lead", name: "lead", widget: "text" }
+              - { label: "Stats (Anzahl Mitarbeitende, Lernende, Stellen)", name: "stats", widget: "list", fields: [
+                  { label: "Zahl", name: "value", widget: "string" },
+                  { label: "Bezeichnung", name: "label", widget: "string" }
+                ]}
+
+      - file: "content/pages/unternehmen.json"
+        label: "Über uns / Unternehmen"
+        name: "unternehmen"
+        fields:
+          - { label: "Hero-Titel", name: "title", widget: "string" }
+          - { label: "Hero-Lead", name: "lead", widget: "text" }
+          - { label: "Hero-Bild", name: "image", widget: "image" }
+          - { label: "Über-uns-Text", name: "body", widget: "markdown" }
+          - label: "Werte (max 4)"
+            name: "values"
+            widget: "list"
+            fields:
+              - { label: "Nummer", name: "num", widget: "string" }
+              - { label: "Titel", name: "title", widget: "string" }
+              - { label: "Beschreibung", name: "desc", widget: "text" }
+
+      - file: "content/pages/kontakt.json"
+        label: "Kontakt"
+        name: "kontakt"
+        fields:
+          - { label: "Hero-Titel", name: "title", widget: "string" }
+          - { label: "Hero-Lead", name: "lead", widget: "text" }
+          - { label: "Karten-Koordinaten (lat,lng)", name: "coords", widget: "string", default: "47.2287,7.5379" }
+
+      - file: "content/pages/kundendienst.json"
+        label: "Kundendienst"
+        name: "kundendienst"
+        fields:
+          - { label: "Hero-Titel", name: "title", widget: "string" }
+          - { label: "Hero-Lead", name: "lead", widget: "text" }
+          - { label: "Intro-Text", name: "intro", widget: "markdown" }
+
+  # ===== SERVICE PAGES =====
+  - name: "services"
+    label: "🛁 Leistungen"
+    folder: "content/services"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Slug (URL: sanitaer, heizung, ...)", name: "slug", widget: "string" }
+      - { label: "Nummer (01-04)", name: "num", widget: "string" }
+      - { label: "Name", name: "name", widget: "string" }
+      - { label: "Titel mit Subline", name: "title", widget: "string" }
+      - { label: "Lead-Text", name: "lead", widget: "text" }
+      - { label: "Hero-Bild", name: "image", widget: "image" }
+      - { label: "Intro (Mehrere Absätze)", name: "intro", widget: "markdown" }
+      - label: "Detaillierte Leistungen (6 Items empfohlen)"
+        name: "items"
+        widget: "list"
+        fields:
+          - { label: "Titel", name: "title", widget: "string" }
+          - { label: "Beschreibung", name: "desc", widget: "text" }
+      - label: "Ansprechpartner"
+        name: "contact"
+        widget: "object"
+        fields:
+          - { label: "Name", name: "name", widget: "string" }
+          - { label: "Rolle", name: "role", widget: "string" }
+          - { label: "Foto", name: "photo", widget: "image" }
+          - { label: "Beschreibung", name: "lead", widget: "text" }
+
+  # ===== TEAM MEMBERS =====
+  - name: "team"
+    label: "👥 Team-Mitglieder"
+    folder: "content/team"
+    create: true
+    slug: "{{slug}}"
+    sortable_fields: [ "order", "name", "department" ]
+    view_groups:
+      - { label: "Nach Abteilung", field: "department" }
+    fields:
+      - { label: "Reihenfolge", name: "order", widget: "number", default: 0 }
+      - { label: "Name", name: "name", widget: "string" }
+      - { label: "Rolle / Funktion", name: "role", widget: "string" }
+      - label: "Abteilung"
+        name: "department"
+        widget: "select"
+        options: [ "Leitung", "Verwaltungsrat", "Administration", "Technik", "Kundendienst", "Werkstatt" ]
+      - { label: "Foto", name: "photo", widget: "image" }
+      - { label: "Lernende/r?", name: "lehrling", widget: "boolean", default: false, required: false }
+      - { label: "Aktiv?", name: "active", widget: "boolean", default: true }
+
+  # ===== REFERENCES / PROJECTS =====
+  - name: "references"
+    label: "🏗 Referenzen / Projekte"
+    folder: "content/references"
+    create: true
+    slug: "{{slug}}"
+    sortable_fields: [ "year", "title" ]
+    fields:
+      - { label: "Projekt-Titel", name: "title", widget: "string" }
+      - { label: "Ort", name: "location", widget: "string" }
+      - { label: "Jahr / Zeitraum", name: "year", widget: "string" }
+      - label: "Gewerk-Tag"
+        name: "tag"
+        widget: "select"
+        options: [ "Sanitär", "Heizung", "Spenglerei", "Flachdach", "Alle Gewerke", "PV-Anlagen", "Sanitär · Heizung", "Spenglerei · Flachdach · Sanitär" ]
+      - { label: "Auftraggeber", name: "client", widget: "string", required: false }
+      - { label: "Architekt", name: "architect", widget: "string", required: false }
+      - { label: "Kurzbeschreibung", name: "description", widget: "text" }
+      - label: "Bilder"
+        name: "images"
+        widget: "list"
+        fields:
+          - { label: "Bild", name: "image", widget: "image" }
+          - { label: "Bildunterschrift", name: "alt", widget: "string", required: false }
+      - { label: "Veröffentlicht?", name: "published", widget: "boolean", default: true }
+
+  # ===== JOBS =====
+  - name: "jobs"
+    label: "💼 Offene Stellen"
+    folder: "content/jobs"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Stellentitel", name: "title", widget: "string" }
+      - label: "Gewerk / Abteilung"
+        name: "department"
+        widget: "select"
+        options: [ "Sanitär", "Heizung", "Spenglerei", "Flachdach", "Administration", "Kader" ]
+      - { label: "Pensum (z.B. Vollzeit 100% oder 60-100%)", name: "pensum", widget: "string", default: "Vollzeit 100%" }
+      - { label: "Ort", name: "location", widget: "string", default: "Solothurn" }
+      - { label: "Eintritt (z.B. Sofort, Nach Absprache)", name: "start", widget: "string", default: "Sofort" }
+      - { label: "Kurzbeschreibung", name: "summary", widget: "text" }
+      - { label: "Volltext (Anforderungen, Aufgaben, Benefits)", name: "body", widget: "markdown", required: false }
+      - { label: "Veröffentlicht?", name: "published", widget: "boolean", default: true }
+
+  # ===== APPRENTICESHIPS =====
+  - name: "apprenticeships"
+    label: "🎓 Lehrstellen"
+    folder: "content/apprenticeships"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Titel", name: "title", widget: "string" }
+      - { label: "Nummer", name: "num", widget: "string" }
+      - { label: "Dauer", name: "duration", widget: "string" }
+      - { label: "Beschreibung", name: "description", widget: "text" }
+      - { label: "Mentor (Name)", name: "mentor", widget: "string", required: false }
+      - { label: "Aktiv?", name: "active", widget: "boolean", default: true }
+
+  # ===== NEWS / AKTUELLES =====
+  - name: "news"
+    label: "📰 Aktuelles / News"
+    folder: "content/news"
+    create: true
+    slug: "{{year}}-{{month}}-{{slug}}"
+    fields:
+      - { label: "Titel", name: "title", widget: "string" }
+      - { label: "Datum", name: "date", widget: "datetime", default: "" }
+      - label: "Kategorie"
+        name: "tag"
+        widget: "select"
+        options: [ "Projekt", "Karriere", "Förderung", "Branchen-News", "Saudan intern" ]
+      - { label: "Vorschaubild", name: "image", widget: "image" }
+      - { label: "Kurztext (Vorschau)", name: "summary", widget: "text" }
+      - { label: "Volltext", name: "body", widget: "markdown" }
+      - { label: "Veröffentlicht?", name: "published", widget: "boolean", default: true }

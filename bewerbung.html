@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bewerbung — Saudan AG</title>
+<meta name="description" content="Werde Teil des Saudan-Teams. Offene Stellen und Lehrstellen in Solothurn — in 2 Minuten beworben." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=Audiowide&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/main.css" />
+<link rel="stylesheet" href="assets/css/bewerbung.css" />
+<script>if(sessionStorage.getItem('saudan-transition'))document.documentElement.classList.add('page-entering');</script>
+<script>if(sessionStorage.getItem("saudan-pt")){var s=document.createElement("style");s.textContent=".pt-pre{position:fixed;inset:0;background:#0069aa;z-index:99998}";document.head.appendChild(s);document.documentElement.insertAdjacentHTML("afterbegin","<div class=pt-pre id=ptPre></div>");}</script>
+</head>
+<body class="bewerbung-body">
+
+<!-- Cursor ring -->
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+<!-- Navigation — Bewerbungsmodus (fokussiert) -->
+<header class="nav nav--apply" id="nav">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__logo nav__logo--back" aria-label="Zurück zur Startseite">
+      <svg class="nav__back-arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+      <img src="assets/img/logo.svg" alt="Saudan AG" class="logo-img" />
+    </a>
+    <div class="nav__apply-meta">
+      <span class="nav__apply-mode">
+        <span class="dot"></span>
+        Bewerbungsmodus
+      </span>
+    </div>
+    <a href="tel:+41326282222" class="btn btn--ghost nav__cta nav__cta--phone">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.33 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span>+41 32 628 22 22</span>
+    </a>
+  </div>
+</header>
+
+<main class="apply-app">
+
+  <!-- ===== Jobs Liste ===== -->
+  <section class="apply-view apply-view--active" data-view="jobs">
+    <div class="apply-hero">
+      <div class="container">
+        <span class="eyebrow"><span class="dot"></span> Karriere bei Saudan</span>
+        <h1>Werde Teil des <span class="accent">Saudan-Teams.</span></h1>
+        <p class="apply-hero__lead">
+          Wir sind ein Familienbetrieb mit Herzblut für sauberes Handwerk. Wenn dir Qualität, Teamgeist und Eigenverantwortung wichtig sind, bist du bei uns richtig.
+        </p>
+        <div class="apply-hero__meta">
+          <span><strong>40+</strong> Mitarbeitende</span>
+          <span><strong>15</strong> Lernende</span>
+          <span><strong>4</strong> Gewerke</span>
+          <span><strong>2 Min.</strong> bis zur Bewerbung</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="job-filter" id="jobFilter">
+        <button class="chip is-active" data-filter="all">Alle Stellen</button>
+        <button class="chip" data-filter="sanitaer">Sanitär</button>
+        <button class="chip" data-filter="heizung">Heizung</button>
+        <button class="chip" data-filter="spenglerei">Spenglerei</button>
+        <button class="chip" data-filter="flachdach">Flachdach</button>
+        <button class="chip" data-filter="lehre">Lehrstellen</button>
+        <button class="chip" data-filter="admin">Administration</button>
+      </div>
+
+      <div class="job-grid" id="jobGrid">
+        <article class="job-card" data-dept="sanitaer" data-job="Sanitärinstallateur/in EFZ" data-dept-label="Sanitär">
+          <div class="job-card__head">
+            <span class="job-card__tag">Sanitär</span>
+            <span class="job-card__type">Vollzeit · 100%</span>
+          </div>
+          <h3>Sanitärinstallateur/in EFZ</h3>
+          <p>Du installierst Bäder, Küchen und Wasseraufbereitung in Neubau- und Sanierungsprojekten.</p>
+          <ul class="job-card__meta">
+            <li><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Solothurn</li>
+            <li><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Sofort</li>
+          </ul>
+          <button class="job-card__btn" data-apply>
+            <span>Jetzt bewerben</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </button>
+        </article>
+
+        <article class="job-card" data-dept="heizung" data-job="Heizungsmonteur/in EFZ" data-dept-label="Heizung">
+          <div class="job-card__head">
+            <span class="job-card__tag">Heizung</span>
+            <span class="job-card__type">Vollzeit · 100%</span>
+          </div>
+          <h3>Heizungsmonteur/in EFZ</h3>
+          <p>Wärmepumpen, Solar und Hybridsysteme — du baust die Heizungen von morgen ein.</p>
+          <ul class="job-card__meta">
+            <li><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Solothurn</li>
+            <li><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Sofort / nach Absprache</li>
+          </ul>
+          <button class="job-card__btn" data-apply>
+            <span>Jetzt bewerben</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </button>
+        </article>
+
+        <article class="job-card" data-dept="spenglerei" data-job="Spengler/in EFZ" data-dept-label="Spenglerei">
+          <div class="job-card__head">
+            <span class="job-card__tag">Spenglerei</span>
+            <span class="job-card__type">Vollzeit · 100%</span>
+          </div>
+          <h3>Spengler/in EFZ</h3>
+          <p>Massarbeit aus Kupfer, Titanzink und Aluminium — von der Werkstatt aufs Dach.</p>
+          <ul class="job-card__meta">
+            <li><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Solothurn</li>
+            <li><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Sofort</li>
+          </ul>
+          <button class="job-card__btn" data-apply>
+            <span>Jetzt bewerben</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </button>
+        </article>
+
+        <article class="job-card" data-dept="flachdach" data-job="Flachdachprofi" data-dept-label="Flachdach">
+          <div class="job-card__head">
+            <span class="job-card__tag">Flachdach</span>
+            <span class="job-card__type">Vollzeit · 100%</span>
+          </div>
+          <h3>Flachdachprofi</h3>
+          <p>Du dichtest ab, sanierst und begrünst Flachdächer. Höhentauglich, sorgfältig, zuverlässig.</p>
+          <ul class="job-card__meta">
+            <li><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Region Solothurn / Bern</li>
+            <li><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Sofort</li>
+          </ul>
+          <button class="job-card__btn" data-apply>
+            <span>Jetzt bewerben</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </button>
+        </article>
+
+        <article class="job-card" data-dept="sanitaer" data-job="Bauleiter/in Sanitär & Heizung" data-dept-label="Sanitär · Heizung">
+          <div class="job-card__head">
+            <span class="job-card__tag">Sanitär · Heizung</span>
+            <span class="job-card__type">Vollzeit · Kader</span>
+          </div>
+          <h3>Bauleiter/in Sanitär & Heizung</h3>
+          <p>Du führst Projekte von der Offerte bis zur Übergabe. Mit eigenem Team und freier Hand.</p>
+          <ul class="job-card__meta">
+            <li><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Solothurn</li>
+            <li><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Nach Absprache</li>
+          </ul>
+          <button class="job-card__btn" data-apply>
+            <span>Jetzt bewerben</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </button>
+        </article>
+
+        <article class="job-card job-card--accent" data-dept="lehre" data-job="Lehrstelle Sanitärinstallateur/in EFZ" data-dept-label="Sanitär">
+          <div class="job-card__head">
+            <span class="job-card__tag job-card__tag--accent">Lehrstelle 2026</span>
+            <span class="job-card__type">4 Jahre EFZ</span>
+          </div>
+          <h3>Lehrstelle Sanitärinstallateur/in EFZ</h3>
+          <p>Starte deine Karriere mit uns. Strukturierte Ausbildung, persönliche Begleitung, top Ausstattung.</p>
+          <ul class="job-card__meta">
+            <li><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Solothurn</li>
+            <li><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Start August 2026</li>
+          </ul>
+          <button class="job-card__btn" data-apply>
+            <span>Jetzt bewerben</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </button>
+        </article>
+
+        <article class="job-card job-card--accent" data-dept="lehre" data-job="Lehrstelle Heizungsinstallateur/in EFZ" data-dept-label="Heizung">
+          <div class="job-card__head">
+            <span class="job-card__tag job-card__tag--accent">Lehrstelle 2026</span>
+            <span class="job-card__type">3 Jahre EFZ</span>
+          </div>
+          <h3>Lehrstelle Heizungsinstallateur/in EFZ</h3>
+          <p>Lerne die Heizung von morgen — Wärmepumpen, Solar, smarte Steuerungen.</p>
+          <ul class="job-card__meta">
+            <li><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Solothurn</li>
+            <li><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Start August 2026</li>
+          </ul>
+          <button class="job-card__btn" data-apply>
+            <span>Jetzt bewerben</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </button>
+        </article>
+
+        <article class="job-card job-card--accent" data-dept="lehre" data-job="Lehrstelle Spengler/in EFZ" data-dept-label="Spenglerei">
+          <div class="job-card__head">
+            <span class="job-card__tag job-card__tag--accent">Lehrstelle 2026</span>
+            <span class="job-card__type">3 Jahre EFZ</span>
+          </div>
+          <h3>Lehrstelle Spengler/in EFZ</h3>
+          <p>Vom Blech zum fertigen Dach — Präzision und kreatives Arbeiten an der frischen Luft.</p>
+          <ul class="job-card__meta">
+            <li><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Solothurn</li>
+            <li><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Start August 2026</li>
+          </ul>
+          <button class="job-card__btn" data-apply>
+            <span>Jetzt bewerben</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </button>
+        </article>
+
+        <article class="job-card" data-dept="admin" data-job="Sachbearbeiter/in Disposition" data-dept-label="Administration">
+          <div class="job-card__head">
+            <span class="job-card__tag">Administration</span>
+            <span class="job-card__type">60–100%</span>
+          </div>
+          <h3>Sachbearbeiter/in Disposition</h3>
+          <p>Du koordinierst Aufträge, Termine und Material — der Drehpunkt zwischen Büro und Baustelle.</p>
+          <ul class="job-card__meta">
+            <li><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Solothurn</li>
+            <li><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Nach Absprache</li>
+          </ul>
+          <button class="job-card__btn" data-apply>
+            <span>Jetzt bewerben</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </button>
+        </article>
+      </div>
+
+      <div class="initiativ-banner">
+        <div>
+          <h3>Nichts Passendes dabei?</h3>
+          <p>Wir freuen uns immer über Initiativbewerbungen — vielleicht passt's für die nächste Saison.</p>
+        </div>
+        <button class="btn btn--primary btn--lg" data-apply data-job="Initiativbewerbung" data-dept-label="Initiativbewerbung">
+          <span>Initiativbewerbung</span>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Funnel ===== -->
+  <section class="apply-view" data-view="funnel" id="funnelView">
+    <div class="funnel">
+      <header class="funnel__bar">
+        <button class="funnel__back" id="funnelBack" type="button" aria-label="Zurück">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+          <span>Zurück</span>
+        </button>
+        <div class="funnel__progress">
+          <div class="funnel__progress-bar" id="funnelProgress"></div>
+        </div>
+        <button class="funnel__close" id="funnelClose" type="button" aria-label="Schliessen">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </header>
+
+      <div class="funnel__stage">
+
+        <!-- STEP 1: Position -->
+        <div class="funnel__step is-active" data-step="1">
+          <div class="step__inner">
+            <span class="step__hint">Schritt 1 von 7</span>
+            <h2 class="step__title">Du bewirbst dich für<br><span class="accent" id="selectedJob">—</span></h2>
+            <p class="step__lead">In 7 Schritten zur Bewerbung — keine langen Formulare, alles klickbar.</p>
+            <div class="step__cta">
+              <button class="btn btn--primary btn--lg" data-next>
+                <span>Los geht's</span>
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </button>
+              <span class="step__hint-time">⏱ ca. 2 Minuten</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 2: Experience -->
+        <div class="funnel__step" data-step="2">
+          <div class="step__inner">
+            <span class="step__hint">Schritt 2 von 7</span>
+            <h2 class="step__title">Welche <span class="accent">Erfahrung</span> bringst du mit?</h2>
+            <p class="step__lead">Wir freuen uns über jeden — vom Lernenden bis zum Profi.</p>
+            <div class="choices choices--grid-2" data-field="experience">
+              <button class="choice" data-value="Lernender / Quereinsteiger">
+                <span class="choice__icon">🌱</span>
+                <span class="choice__title">Lernender / Quereinsteiger</span>
+                <span class="choice__sub">Wenig oder keine Berufserfahrung</span>
+              </button>
+              <button class="choice" data-value="1-3 Jahre">
+                <span class="choice__icon">⚒</span>
+                <span class="choice__title">1 – 3 Jahre</span>
+                <span class="choice__sub">Solide Grundkenntnisse</span>
+              </button>
+              <button class="choice" data-value="4-8 Jahre">
+                <span class="choice__icon">🛠</span>
+                <span class="choice__title">4 – 8 Jahre</span>
+                <span class="choice__sub">Erfahrener Allrounder</span>
+              </button>
+              <button class="choice" data-value="9+ Jahre">
+                <span class="choice__icon">🏆</span>
+                <span class="choice__title">9+ Jahre</span>
+                <span class="choice__sub">Profi / Spezialist</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 3: Availability -->
+        <div class="funnel__step" data-step="3">
+          <div class="step__inner">
+            <span class="step__hint">Schritt 3 von 7</span>
+            <h2 class="step__title">Wann kannst du <span class="accent">starten</span>?</h2>
+            <p class="step__lead">Wähle, was am ehesten passt — wir finden eine Lösung.</p>
+            <div class="choices choices--grid-2" data-field="start">
+              <button class="choice" data-value="Sofort">
+                <span class="choice__icon">⚡</span>
+                <span class="choice__title">Sofort</span>
+                <span class="choice__sub">Innerhalb 2 Wochen</span>
+              </button>
+              <button class="choice" data-value="In 1-3 Monaten">
+                <span class="choice__icon">📅</span>
+                <span class="choice__title">In 1 – 3 Monaten</span>
+                <span class="choice__sub">Klassische Kündigungsfrist</span>
+              </button>
+              <button class="choice" data-value="Später">
+                <span class="choice__icon">🗓</span>
+                <span class="choice__title">Später</span>
+                <span class="choice__sub">In 4+ Monaten</span>
+              </button>
+              <button class="choice" data-value="Flexibel">
+                <span class="choice__icon">🔄</span>
+                <span class="choice__title">Flexibel</span>
+                <span class="choice__sub">Nach Absprache</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 4: Work mode -->
+        <div class="funnel__step" data-step="4">
+          <div class="step__inner">
+            <span class="step__hint">Schritt 4 von 7</span>
+            <h2 class="step__title">Welches <span class="accent">Pensum</span> möchtest du?</h2>
+            <p class="step__lead">Wir bieten flexible Modelle.</p>
+            <div class="choices choices--grid-2" data-field="pensum">
+              <button class="choice" data-value="100%">
+                <span class="choice__icon">💯</span>
+                <span class="choice__title">100% Vollzeit</span>
+                <span class="choice__sub">5 Tage / Woche</span>
+              </button>
+              <button class="choice" data-value="80-90%">
+                <span class="choice__icon">📊</span>
+                <span class="choice__title">80 – 90%</span>
+                <span class="choice__sub">4 – 4.5 Tage / Woche</span>
+              </button>
+              <button class="choice" data-value="50-70%">
+                <span class="choice__icon">⚖️</span>
+                <span class="choice__title">50 – 70%</span>
+                <span class="choice__sub">Teilzeit</span>
+              </button>
+              <button class="choice" data-value="Egal">
+                <span class="choice__icon">🤝</span>
+                <span class="choice__title">Egal</span>
+                <span class="choice__sub">Nach Absprache</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 5: Skills (multi) -->
+        <div class="funnel__step" data-step="5">
+          <div class="step__inner">
+            <span class="step__hint">Schritt 5 von 7 · Mehrfachauswahl</span>
+            <h2 class="step__title">Was zeichnet <span class="accent">dich</span> aus?</h2>
+            <p class="step__lead">Mehrere möglich — wähle alles, was zutrifft.</p>
+            <div class="choices choices--grid-3 choices--multi" data-field="skills" data-multi>
+              <button class="choice choice--sm" data-value="Führerausweis B"><span>🚗 Führerausweis B</span></button>
+              <button class="choice choice--sm" data-value="Höhentauglich"><span>🪜 Höhentauglich</span></button>
+              <button class="choice choice--sm" data-value="Teamplayer"><span>🤝 Teamplayer</span></button>
+              <button class="choice choice--sm" data-value="Selbständig"><span>🎯 Selbständig</span></button>
+              <button class="choice choice--sm" data-value="Schwindelfrei"><span>🏗 Schwindelfrei</span></button>
+              <button class="choice choice--sm" data-value="Wärmepumpen-Erfahrung"><span>♨️ Wärmepumpen</span></button>
+              <button class="choice choice--sm" data-value="Schweiss-Kenntnisse"><span>🔥 Schweissen</span></button>
+              <button class="choice choice--sm" data-value="Kundenkontakt"><span>💬 Kundenkontakt</span></button>
+              <button class="choice choice--sm" data-value="Sauberes Arbeiten"><span>✨ Sauberes Arbeiten</span></button>
+            </div>
+            <div class="step__cta">
+              <button class="btn btn--primary btn--lg" data-next>
+                <span>Weiter</span>
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </button>
+              <button class="btn btn--ghost btn--lg" data-skip>Überspringen</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 6: Contact -->
+        <div class="funnel__step" data-step="6">
+          <div class="step__inner step__inner--narrow">
+            <span class="step__hint">Schritt 6 von 7</span>
+            <h2 class="step__title">Wie können wir dich <span class="accent">erreichen</span>?</h2>
+            <p class="step__lead">Damit wir uns persönlich zurückmelden.</p>
+            <form class="step__form" id="contactForm" novalidate>
+              <div class="form-row">
+                <label>
+                  <span>Vorname *</span>
+                  <input type="text" name="firstname" required autocomplete="given-name" />
+                </label>
+                <label>
+                  <span>Nachname *</span>
+                  <input type="text" name="lastname" required autocomplete="family-name" />
+                </label>
+              </div>
+              <label>
+                <span>E-Mail *</span>
+                <input type="email" name="email" required autocomplete="email" placeholder="dein@email.ch" />
+              </label>
+              <label>
+                <span>Telefon *</span>
+                <input type="tel" name="phone" required autocomplete="tel" placeholder="+41 …" />
+              </label>
+              <label>
+                <span>Wohnort</span>
+                <input type="text" name="city" autocomplete="address-level2" placeholder="z. B. Solothurn" />
+              </label>
+              <div class="step__cta">
+                <button class="btn btn--primary btn--lg" type="button" data-next>
+                  <span>Weiter</span>
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- STEP 7: Documents -->
+        <div class="funnel__step" data-step="7">
+          <div class="step__inner step__inner--narrow">
+            <span class="step__hint">Schritt 7 von 7 · Fast geschafft</span>
+            <h2 class="step__title">Deine <span class="accent">Unterlagen</span></h2>
+            <p class="step__lead">CV ist Pflicht. Motivationsschreiben, Zeugnisse & Diplome sind willkommen.</p>
+
+            <div class="uploads">
+              <label class="upload" data-required>
+                <input type="file" accept=".pdf,.doc,.docx" data-upload="cv" />
+                <div class="upload__icon">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12"/></svg>
+                </div>
+                <div class="upload__body">
+                  <strong>Lebenslauf (CV) *</strong>
+                  <span class="upload__hint">PDF, DOC oder DOCX · max 10 MB</span>
+                  <span class="upload__file"></span>
+                </div>
+              </label>
+
+              <label class="upload">
+                <input type="file" accept=".pdf,.doc,.docx" data-upload="motivation" />
+                <div class="upload__icon">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+                </div>
+                <div class="upload__body">
+                  <strong>Motivationsschreiben</strong>
+                  <span class="upload__hint">Optional</span>
+                  <span class="upload__file"></span>
+                </div>
+              </label>
+
+              <label class="upload">
+                <input type="file" accept=".pdf,.jpg,.jpeg,.png" multiple data-upload="diplomas" />
+                <div class="upload__icon">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 15-8.5-8.5a2.83 2.83 0 1 1 4-4L12 7l4.5-4.5a2.83 2.83 0 0 1 4 4L12 15z"/></svg>
+                </div>
+                <div class="upload__body">
+                  <strong>Zeugnisse & Diplome</strong>
+                  <span class="upload__hint">PDF oder Bild · mehrere möglich</span>
+                  <span class="upload__file"></span>
+                </div>
+              </label>
+            </div>
+
+            <label class="step__textarea">
+              <span>Möchtest du uns noch etwas mitteilen?</span>
+              <textarea name="message" rows="3" placeholder="Optional"></textarea>
+            </label>
+
+            <label class="step__check">
+              <input type="checkbox" id="dsCheck" />
+              <span>Ich bin einverstanden, dass meine Daten zur Bearbeitung der Bewerbung gespeichert werden.</span>
+            </label>
+
+            <div class="step__cta">
+              <button class="btn btn--primary btn--lg" id="submitApp">
+                <span>Bewerbung absenden</span>
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- DONE -->
+        <div class="funnel__step" data-step="done">
+          <div class="step__inner step__inner--narrow step__inner--center">
+            <div class="success-burst">
+              <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <h2 class="step__title">Danke, <span class="accent" id="finalName">—</span>!</h2>
+            <p class="step__lead">Deine Bewerbung für <strong id="finalJob">—</strong> ist bei uns angekommen. Wir melden uns innerhalb von <strong>3 Arbeitstagen</strong>.</p>
+            <div class="success-stats">
+              <div><strong>24 h</strong><span>Erste Reaktion</span></div>
+              <div><strong>3 Tage</strong><span>Persönliche Rückmeldung</span></div>
+              <div><strong>1 Woche</strong><span>Gespräch</span></div>
+            </div>
+            <a href="index.html" class="btn btn--ghost btn--lg">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+              <span>Zurück zur Startseite</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script src="assets/js/transitions.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/bewerbung.js"></script>
+</body>
+</html>

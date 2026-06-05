@@ -1,0 +1,24 @@
+{
+  "title": "Neubau EFH Moosseedorf",
+  "location": "Moosseedorf",
+  "year": "2020",
+  "tag": "Heizung · Sanitär",
+  "client": "Familie Hosmann",
+  "architect": "graz architekten ag",
+  "description": "Heizung und Sanitär für Familie Hosmann.",
+  "images": [
+    {
+      "image": "/assets/img/references/moosseedorf-1.jpg",
+      "alt": "Neubau EFH Moosseedorf"
+    },
+    {
+      "image": "/assets/img/references/moosseedorf-2.jpg",
+      "alt": "Neubau EFH Moosseedorf"
+    },
+    {
+      "image": "/assets/img/references/moosseedorf-3.jpg",
+      "alt": "Neubau EFH Moosseedorf"
+    }
+  ],
+  "published": true
+}

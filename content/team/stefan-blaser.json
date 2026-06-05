@@ -1,0 +1,9 @@
+{
+  "order": 2,
+  "name": "Stefan Blaser",
+  "role": "VR-Präsident",
+  "department": "Verwaltungsrat",
+  "photo": "/assets/img/team/stefan.png",
+  "lehrling": false,
+  "active": true
+}

@@ -1,0 +1,9 @@
+{
+  "order": 20,
+  "name": "Davide Vietri",
+  "role": "Abteilungsleiter Sanitär",
+  "department": "Technik",
+  "photo": "/assets/img/team/davide.jpg",
+  "lehrling": false,
+  "active": true
+}

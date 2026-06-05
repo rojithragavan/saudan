@@ -1,0 +1,9 @@
+{
+  "order": 1,
+  "name": "Heiner Stähli",
+  "role": "Geschäftsführer",
+  "department": "Leitung",
+  "photo": "/assets/img/team/heiner.jpg",
+  "lehrling": false,
+  "active": true
+}

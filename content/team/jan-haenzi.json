@@ -1,0 +1,9 @@
+{
+  "order": 22,
+  "name": "Jan Hänzi",
+  "role": "Projektleiter Sanitär",
+  "department": "Technik",
+  "photo": "/assets/img/team/jan.jpg",
+  "lehrling": false,
+  "active": true
+}

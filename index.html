@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Saudan AG — Saudan AG</title>
+<meta name="description" content="Sanitär, Heizung, Spenglerei und Flachdach aus einer Hand. Familienbetrieb in Solothurn seit 1947." />
+<link rel="stylesheet" href="assets/css/main.css" />
+<link rel="stylesheet" href="assets/css/plus.css" />
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg" />
+<script>if(sessionStorage.getItem("saudan-pt")){var s=document.createElement("style");s.textContent=".pt-pre{position:fixed;inset:0;background:#0069aa;z-index:99998}";document.head.appendChild(s);document.documentElement.insertAdjacentHTML("afterbegin","<div class=pt-pre id=ptPre></div>");}</script>
+</head>
+<body>
+
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__logo" aria-label="Saudan AG">
+      <img src="assets/img/logo.svg" alt="Saudan AG" class="logo-img" />
+    </a>
+
+    <nav class="nav__links" aria-label="Hauptnavigation">
+
+      <div class="nav__item has-dropdown">
+        <button class="nav__trigger" type="button" aria-expanded="false">
+          Leistungen
+          <svg class="nav__chev" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="dropdown" role="menu">
+          <div class="dropdown__grid dropdown__grid--leistungen">
+            <a class="dropdown__item" href="sanitaer/index.html">
+              <div class="dropdown__icon" style="background-image:url('assets/img/services/sanitaer.jpg')"></div>
+              <div><strong>Sanitär</strong><span>Bäder, Küchen, Wasseraufbereitung</span></div>
+            </a>
+            <a class="dropdown__item" href="heizung/index.html">
+              <div class="dropdown__icon" style="background-image:url('assets/img/services/heizung.jpg')"></div>
+              <div><strong>Heizung</strong><span>Wärmepumpe, Solar, Pellet</span></div>
+            </a>
+            <a class="dropdown__item" href="spenglerei/index.html">
+              <div class="dropdown__icon" style="background-image:url('assets/img/services/spenglerei.jpg')"></div>
+              <div><strong>Spenglerei</strong><span>Falzdach, Bleche, Kupfer</span></div>
+            </a>
+            <a class="dropdown__item" href="flachdach/index.html">
+              <div class="dropdown__icon" style="background-image:url('assets/img/services/flachdach.jpg')"></div>
+              <div><strong>Flachdach</strong><span>Abdichtung, Begrünung</span></div>
+            </a>
+          </div>
+          <div class="dropdown__footer">
+            <a href="kundendienst/index.html" class="dropdown__link">→ 24h Kundendienst · Pikett 079 350 62 44</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav__item has-dropdown">
+        <button class="nav__trigger" type="button" aria-expanded="false">
+          Unternehmen
+          <svg class="nav__chev" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="dropdown" role="menu">
+          <div class="dropdown__grid dropdown__grid--list">
+            <a class="dropdown__item-simple" href="unternehmen/index.html"><strong>Über uns</strong><span>Familienbetrieb seit 1947</span></a>
+            <a class="dropdown__item-simple" href="team/index.html"><strong>Team</strong><span>19 Mitarbeitende & Lernende</span></a>
+            <a class="dropdown__item-simple" href="referenzen/index.html"><strong>Referenzen</strong><span>Projekte aus allen Gewerken</span></a>
+            <a class="dropdown__item-simple" href="aktuelles/index.html"><strong>Aktuelles</strong><span>News & Projekt-Updates</span></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav__item has-dropdown">
+        <button class="nav__trigger" type="button" aria-expanded="false">
+          Karriere
+          <span class="nav__badge">9</span>
+          <svg class="nav__chev" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="dropdown" role="menu">
+          <div class="dropdown__grid dropdown__grid--list">
+            <a class="dropdown__item-simple" href="offene-stellen/index.html"><strong>Offene Stellen <em class="dropdown__count">4</em></strong><span>Spengler, Polybauer, Sanitär- & Heizungsmonteure</span></a>
+            <a class="dropdown__item-simple" href="lehrstellen/index.html"><strong>Lehrstellen <em class="dropdown__count">5</em></strong><span>Sanitär, Heizung, Spenglerei, Polybauer, Gebäudetechnikplaner</span></a>
+          </div>
+        </div>
+      </div>
+
+      <a href="kontakt/index.html" class="nav__link">Kontakt</a>
+    </nav>
+
+    <a href="tel:+41326282222" class="btn btn--primary nav__cta">Offerte anfragen</a>
+    <button class="nav__burger" id="navBurger" aria-label="Menü öffnen">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="container hero__inner">
+    <div class="hero__content">
+      <span class="hero__badge reveal"><span class="dot"></span> Solothurn · Gegründet 1947</span>
+      <h1 class="hero__title reveal">
+        Handwerk mit
+        <span class="accent">Herzblut</span> und Präzision.
+      </h1>
+      <p class="hero__lead reveal">
+        Sanitär, Heizung, Spenglerei und Flachdach — Gebäudetechnik aus einer Hand. Über 75 Jahre Erfahrung,
+        2'500 realisierte Projekte und ein Team von 40 Spezialisten.
+      </p>
+      <div class="hero__ctas reveal">
+        <a href="kontakt/index.html" class="btn btn--primary btn--lg">Projekt besprechen</a>
+        <a href="#leistungen" class="btn btn--ghost btn--lg">Leistungen ansehen</a>
+      </div>
+    </div>
+    <div class="hero__visual reveal">
+      <div class="hero__video">
+        <video autoplay muted loop playsinline preload="metadata">
+          <source src="assets/video/spotlight-flachdach-sven.mp4" type="video/mp4">
+        </video>
+        <div class="hero__video-badge"><strong>Saudan AG</strong><span>Sven · Flachdach-Team</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="container hero__stats-wrap">
+    <div class="hero__stats reveal">
+      <div class="stat"><div class="stat__num" data-count="75">0</div><div class="stat__label">Jahre Erfahrung</div></div>
+      <div class="stat"><div class="stat__num" data-count="2500">0</div><div class="stat__label">Realisierte Projekte</div></div>
+      <div class="stat"><div class="stat__num" data-count="40">0</div><div class="stat__label">Spezialisten</div></div>
+      <div class="stat"><div class="stat__num" data-count="4">0</div><div class="stat__label">Gewerke</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="leistungen" class="section section--light">
+  <div class="container">
+    <div class="section__head reveal">
+      <span class="eyebrow"><span class="dot"></span> Leistungen</span>
+      <h2 class="section__title">Vier Gewerke. <span class="accent">Ein Partner.</span></h2>
+      <p class="section__lead">Von der Planung bis zur Wartung — wir begleiten Sie über den gesamten Lebenszyklus Ihres Gebäudes.</p>
+    </div>
+    <div class="leistung-cards">
+      <a class="leistung-card" href="sanitaer/index.html">
+        <div class="leistung-card__media"><img src="assets/img/services/sanitaer.jpg" alt="Sanitär" loading="lazy"></div>
+        <div class="leistung-card__body"><span class="leistung-card__num">01</span><h3>Sanitär</h3><p>Für die Freude am Wasser — Bäder, Küchen, Wasseraufbereitung und Industriebau.</p><span class="leistung-card__arrow">Mehr erfahren →</span></div>
+      </a>
+      <a class="leistung-card" href="heizung/index.html">
+        <div class="leistung-card__media"><img src="assets/img/services/heizung.jpg" alt="Heizung" loading="lazy"></div>
+        <div class="leistung-card__body"><span class="leistung-card__num">02</span><h3>Heizung</h3><p>Effizient heizen — Wärmepumpen, Pellet, Solar, Photovoltaik und mehr.</p><span class="leistung-card__arrow">Mehr erfahren →</span></div>
+      </a>
+      <a class="leistung-card" href="spenglerei/index.html">
+        <div class="leistung-card__media"><img src="assets/img/services/spenglerei.jpg" alt="Spenglerei" loading="lazy"></div>
+        <div class="leistung-card__body"><span class="leistung-card__num">03</span><h3>Spenglerei</h3><p>Bauspenglerei als Kunsthandwerk — Bleche, Rinnen, Falzdächer, Blitzschutz.</p><span class="leistung-card__arrow">Mehr erfahren →</span></div>
+      </a>
+      <a class="leistung-card" href="flachdach/index.html">
+        <div class="leistung-card__media"><img src="assets/img/services/flachdach.jpg" alt="Flachdach" loading="lazy"></div>
+        <div class="leistung-card__body"><span class="leistung-card__num">04</span><h3>Flachdach</h3><p>Das Dach als Fundament — Abdichtung, Sanierung und Begrünung.</p><span class="leistung-card__arrow">Mehr erfahren →</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section section--gray">
+  <div class="container">
+    <div class="section__head reveal">
+      <span class="eyebrow"><span class="dot"></span> Referenzen</span>
+      <h2 class="section__title">Projekte, die <span class="accent">Bestand</span> haben.</h2>
+      <p class="section__lead">Eine Auswahl unserer jüngsten Arbeiten in der Region Solothurn.</p>
+    </div>
+    <div class="ref-feature">
+      <a class="ref-feature__card" href="referenzen/index.html">
+        <div class="ref-feature__media"><img src="assets/img/references/hofgarten-1.jpg" alt="Hofgarten Bellach" loading="lazy"></div>
+        <div class="ref-feature__body"><span class="ref-feature__tag">2024 · PV-Anlagen</span><h3>Zentrum Hofgarten Bellach</h3></div>
+      </a>
+      <a class="ref-feature__card" href="referenzen/index.html">
+        <div class="ref-feature__media"><img src="assets/img/references/kurhaus-1.jpg" alt="Kurhaus Weissenstein" loading="lazy"></div>
+        <div class="ref-feature__body"><span class="ref-feature__tag">2019 · Alle Gewerke</span><h3>Kurhaus Weissenstein</h3></div>
+      </a>
+      <a class="ref-feature__card" href="referenzen/index.html">
+        <div class="ref-feature__media"><img src="assets/img/references/buergerspital-1.jpg" alt="Bürgerspital Solothurn" loading="lazy"></div>
+        <div class="ref-feature__body"><span class="ref-feature__tag">2016-2020 · Sanitär</span><h3>Bürgerspital Solothurn</h3></div>
+      </a>
+    </div>
+    <div class="section-cta reveal">
+      <a href="referenzen/index.html" class="btn btn--ghost btn--lg">Alle Referenzen ansehen</a>
+    </div>
+  </div>
+</section>
+
+<section class="section section--dark">
+  <div class="container two-col-flat reveal">
+    <div>
+      <span class="eyebrow eyebrow--light"><span class="dot"></span> Karriere</span>
+      <h2 class="section__title section__title--light">Werde Teil unseres <span class="accent">Teams.</span></h2>
+      <p class="section__lead section__lead--light">4 Stellen + 5 Lehrstellen 2024 — vom Lernenden bis zur Projektleitung.</p>
+      <div class="contact-direct">
+        <a href="offene-stellen/index.html" class="btn btn--primary btn--lg">Offene Stellen</a>
+        <a href="lehrstellen/index.html" class="btn btn--ghost btn--lg btn--ghost-light">Lehrstellen</a>
+      </div>
+    </div>
+    <div class="career-stats">
+      <div><strong>40+</strong><span>Mitarbeitende</span></div>
+      <div><strong>15</strong><span>Lernende</span></div>
+      <div><strong>1947</strong><span>gegründet</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--light">
+  <div class="container">
+    <div class="ig-strip reveal">
+      <div class="ig-strip__head">
+        <span class="eyebrow"><span class="dot"></span> Folgen</span>
+        <a href="https://www.instagram.com/saudan_ag/" target="_blank" rel="noopener" class="ig-strip__handle">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r="1" fill="currentColor"/></svg>
+          @saudan_ag
+        </a>
+        <p class="ig-strip__lead">Eindrücke aus dem Saudan-Alltag — Projekte, Team, Werkstatt. Folge uns für mehr.</p>
+        <a href="https://www.instagram.com/saudan_ag/" target="_blank" rel="noopener" class="btn btn--primary">Folgen</a>
+      </div>
+      <div class="ig-strip__grid">
+        <a href="https://www.instagram.com/saudan_ag/" target="_blank" rel="noopener" class="ig-tile"><img src="assets/img/brand/planning-team.jpg" alt="Planning Team"><span class="ig-tile__icon"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/></svg></span></a>
+        <a href="https://www.instagram.com/saudan_ag/" target="_blank" rel="noopener" class="ig-tile"><img src="assets/img/references/hofgarten-1.jpg" alt="Hofgarten"><span class="ig-tile__icon"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/></svg></span></a>
+        <a href="https://www.instagram.com/saudan_ag/" target="_blank" rel="noopener" class="ig-tile"><img src="assets/img/brand/tshirt-saudan.jpg" alt="Saudan Shirt"><span class="ig-tile__icon"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/></svg></span></a>
+        <a href="https://www.instagram.com/saudan_ag/" target="_blank" rel="noopener" class="ig-tile"><img src="assets/img/references/kurhaus-1.jpg" alt="Kurhaus"><span class="ig-tile__icon"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/></svg></span></a>
+        <a href="https://www.instagram.com/saudan_ag/" target="_blank" rel="noopener" class="ig-tile"><img src="assets/img/brand/saudan-sign.jpg" alt="Saudan Sign"><span class="ig-tile__icon"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/></svg></span></a>
+        <a href="https://www.instagram.com/saudan_ag/" target="_blank" rel="noopener" class="ig-tile"><img src="assets/img/brand/lehrling-office.jpg" alt="Lehrling"><span class="ig-tile__icon"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/></svg></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <img src="assets/img/logo.svg" alt="Saudan AG" class="logo-img logo-img--lg" />
+      <p>Sanitär · Heizung · Spenglerei · Flachdach<br/>Gebäudetechnik aus einer Hand seit 1947.</p>
+      <div class="socials">
+        <a href="https://www.linkedin.com/company/saudan-ag/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.22 8h4.56v14H.22V8zM7.4 8h4.37v1.92h.06c.61-1.15 2.1-2.36 4.33-2.36 4.63 0 5.49 3.05 5.49 7.02V22h-4.56v-6.62c0-1.58-.03-3.61-2.2-3.61-2.2 0-2.54 1.72-2.54 3.5V22H7.4V8z"/></svg></a>
+        <a href="https://www.instagram.com/saudan_ag/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r="1" fill="currentColor"/></svg></a>
+        <a href="https://www.tiktok.com/@saudan_ag" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-.88-.05A6.33 6.33 0 0 0 5.8 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1.84-.1z"/></svg></a>
+        <a href="https://www.facebook.com/SaudanAG/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.51 1.49-3.89 3.78-3.89 1.1 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99A10 10 0 0 0 22 12z"/></svg></a>
+      </div>
+    </div>
+    <div class="footer__col">
+      <h5>Leistungen</h5>
+      <a href="sanitaer/index.html">Sanitär</a>
+      <a href="heizung/index.html">Heizung</a>
+      <a href="spenglerei/index.html">Spenglerei</a>
+      <a href="flachdach/index.html">Flachdach</a>
+      <a href="kundendienst/index.html">Kundendienst · 24h</a>
+    </div>
+    <div class="footer__col">
+      <h5>Unternehmen</h5>
+      <a href="unternehmen/index.html">Über uns</a>
+      <a href="team/index.html">Team</a>
+      <a href="referenzen/index.html">Referenzen</a>
+      <a href="aktuelles/index.html">Aktuelles</a>
+    </div>
+    <div class="footer__col">
+      <h5>Karriere</h5>
+      <a href="offene-stellen/index.html">Offene Stellen</a>
+      <a href="lehrstellen/index.html">Lehrstellen</a>
+    </div>
+    <div class="footer__col">
+      <h5>Kontakt</h5>
+      <a href="tel:+41326282222">+41 32 628 22 22</a>
+      <a href="tel:+41793506244">Pikett: 079 350 62 44</a>
+      <a href="mailto:info@saudan.ch">info@saudan.ch</a>
+      <span>Hunnenweg 2<br/>4502 Solothurn</span>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <div class="container footer__bottom-inner">
+      <span>© <span id="year"></span> Saudan AG · Alle Rechte vorbehalten · gegründet 1947</span>
+      <div>
+        <a href="datenschutz/index.html">Datenschutz</a>
+        <a href="kontakt/index.html">Impressum</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/plus.js"></script>
+<script src="assets/js/transitions.js"></script>
+</body>
+</html>

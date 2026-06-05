@@ -1,0 +1,9 @@
+{
+  "order": 42,
+  "name": "Bujar Sulemani",
+  "role": "Servicemonteur Sanitär / Heizung",
+  "department": "Kundendienst",
+  "photo": "/assets/img/team/bujar.jpg",
+  "lehrling": false,
+  "active": true
+}

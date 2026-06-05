@@ -1,0 +1,9 @@
+{
+  "order": 3,
+  "name": "Roger Saudan",
+  "role": "Verwaltungsrat",
+  "department": "Verwaltungsrat",
+  "photo": "/assets/img/team/roger.jpg",
+  "lehrling": false,
+  "active": true
+}

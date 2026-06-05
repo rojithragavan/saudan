@@ -1,0 +1,9 @@
+{
+  "order": 21,
+  "name": "Dirk Möller",
+  "role": "Projektleiter Sanitär",
+  "department": "Technik",
+  "photo": "/assets/img/team/dirk.jpg",
+  "lehrling": false,
+  "active": true
+}

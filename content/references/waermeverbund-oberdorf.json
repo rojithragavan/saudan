@@ -1,0 +1,28 @@
+{
+  "title": "Neubau Wärmeverbund",
+  "location": "Oberdorf",
+  "year": "2018",
+  "tag": "Heizung · Sanitär",
+  "client": "Bürgergemeinde Solothurn",
+  "architect": "Zaugg Architektur AG",
+  "description": "Heizung und Sanitär für die Bürgergemeinde Solothurn.",
+  "images": [
+    {
+      "image": "/assets/img/references/oberdorf-1.jpg",
+      "alt": "Neubau Wärmeverbund"
+    },
+    {
+      "image": "/assets/img/references/oberdorf-2.jpg",
+      "alt": "Neubau Wärmeverbund"
+    },
+    {
+      "image": "/assets/img/references/oberdorf-3.jpg",
+      "alt": "Neubau Wärmeverbund"
+    },
+    {
+      "image": "/assets/img/references/oberdorf-4.jpg",
+      "alt": "Neubau Wärmeverbund"
+    }
+  ],
+  "published": true
+}

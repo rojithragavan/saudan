@@ -1,0 +1,9 @@
+{
+  "order": 24,
+  "name": "Sven Wild",
+  "role": "Projektleiter Spenglerei / Flachdach",
+  "department": "Technik",
+  "photo": "/assets/img/team/sven.jpg",
+  "lehrling": false,
+  "active": true
+}

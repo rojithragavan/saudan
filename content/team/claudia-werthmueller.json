@@ -1,0 +1,9 @@
+{
+  "order": 10,
+  "name": "Claudia Werthmüller",
+  "role": "Leiterin Administration / HR",
+  "department": "Administration",
+  "photo": "/assets/img/team/claudia.jpg",
+  "lehrling": false,
+  "active": true
+}

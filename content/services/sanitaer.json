@@ -1,0 +1,41 @@
+{
+  "slug": "sanitaer",
+  "num": "01",
+  "name": "Sanitär",
+  "title": "Sanitär — vom Bad bis zur Wasseraufbereitung.",
+  "lead": "Wir planen, installieren und unterhalten Bäder, Küchen und Wasseraufbereitungsanlagen — von der Einfamilienhaus-Sanierung bis zum Gewerbebau.",
+  "image": "/assets/img/services/sanitaer.jpg",
+  "intro": "Sanitärinstallationen sind unser angestammtes Handwerk. Mit Spezialisten in Planung, Ausführung und Service decken wir die gesamte Bandbreite ab.\n\nWir denken integriert. Sanitär ohne Heizung, Spenglerei und Flachdach mitzudenken, geht heute nicht mehr.",
+  "items": [
+    {
+      "title": "Badumbau & Komplettsanierung",
+      "desc": "Von der Planung über die Demontage bis zur fertigen Installation."
+    },
+    {
+      "title": "Designbäder & Wellness",
+      "desc": "Massgeschneiderte Lösungen mit Top-Marken (Laufen, Geberit, KWC)."
+    },
+    {
+      "title": "Wasserenthärtung & Filter",
+      "desc": "Kalkfreies Wasser für Haushalt und Gewerbe."
+    },
+    {
+      "title": "Heisswasseraufbereitung",
+      "desc": "Boiler-Erneuerung, Wärmepumpenboiler, Frischwasserstationen."
+    },
+    {
+      "title": "Sanitärobjekte & Armaturen",
+      "desc": "Beratung, Lieferung und Montage von WC, Lavabo, Dusche, Wanne."
+    },
+    {
+      "title": "24h Reparatur- und Servicedienst",
+      "desc": "Bei Wasserschäden oder defekten Anlagen — schnell vor Ort."
+    }
+  ],
+  "contact": {
+    "name": "Davide Vietri",
+    "role": "Abteilungsleiter Sanitär",
+    "photo": "/assets/img/team/davide.jpg",
+    "lead": "Davide leitet unsere Sanitärabteilung und berät kompetent zu Bad-Sanierungen und Wasseraufbereitung."
+  }
+}

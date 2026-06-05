@@ -1,0 +1,28 @@
+{
+  "title": "Bürgerspital Solothurn",
+  "location": "Solothurn",
+  "year": "2016 – 2020",
+  "tag": "Sanitär",
+  "client": "Hochbauamt Kanton Solothurn",
+  "architect": "",
+  "description": "Sanitär-Installationen im Auftrag des Hochbauamts und der Solothurner Spitäler AG.",
+  "images": [
+    {
+      "image": "/assets/img/references/buergerspital-1.jpg",
+      "alt": "Bürgerspital Solothurn"
+    },
+    {
+      "image": "/assets/img/references/buergerspital-2.jpg",
+      "alt": "Bürgerspital Solothurn"
+    },
+    {
+      "image": "/assets/img/references/buergerspital-3.jpg",
+      "alt": "Bürgerspital Solothurn"
+    },
+    {
+      "image": "/assets/img/references/buergerspital-4.jpg",
+      "alt": "Bürgerspital Solothurn"
+    }
+  ],
+  "published": true
+}
